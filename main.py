@@ -13,6 +13,10 @@ balance" of $17.42, and the secret was the account itself.
 
 import os
 
+# Second editing pass (thinking_revised): read aloud, "approved"
+# keeps the bank-alert register, "Active balance" is the turn
+# against "Passive Income", and "me" lands the account's voice
+# in the last word. 98 characters, one line, under the 180 cap.
 LINE = (
     "2:03 AM: $199.99 for 'Passive Income Secrets' approved. "
     "Active balance: $17.42. The secret was me."
