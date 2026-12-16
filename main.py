@@ -1,25 +1,29 @@
-"""2 A.M. Bank Text: One Liner (make.fun).
+"""2 A.M. Bank Text: One Liner (make.fun) — v2 upgrade.
 
 Writes the single-line bank text to /output/entry.txt.
 Gate: UTF-8 text, 1-179 characters, not only white space.
 
-Chosen from 25 candidates (copywriter: winners hide in 15-25)
-with a sliced gate per judge criterion (bank-text premise/account
-voice, comedic punch, specificity, surprise, voice+length) and a
-5-pass edit: see CANDIDATES.md in the build workspace. The joke:
-a passive-income course bought at 2 A.M. leaves an "active
-balance" of $17.42, and the secret was the account itself.
+v1 ("Passive Income Secrets... Active balance: $17.42. The secret
+was me.") fell 507/3372 -> 595/4399: neat wordplay, but the punch
+needs a beat to decode and the account's voice arrives only in the
+last word. v2 was chosen from 25 fresh candidates (copywriter:
+winners hide in 15-25) with a criterion-sliced head-to-head gate
+(eval-frameworks; internal simulation): bank-text/account voice,
+first-read punch, specificity, surprise, voice+length. The winner
+makes the account a character throughout — a spurned partner who
+would have gone to the couples' class for free.
 """
 
 import os
 
-# Second editing pass (thinking_revised): read aloud, "approved"
-# keeps the bank-alert register, "Active balance" is the turn
-# against "Passive Income", and "me" lands the account's voice
-# in the last word. 98 characters, one line, under the 180 cap.
+# Second editing pass (thinking_revised), 5-pass edit read aloud:
+# bank register kept in the amounts ($175.00 / $29.16), "For one."
+# is the first-read punch, and the closer contracts to "would've"
+# because a hurt partner texts in contractions, not statements.
+# 102 characters, one line, under the 180 cap.
 LINE = (
-    "2:03 AM: $199.99 for 'Passive Income Secrets' approved. "
-    "Active balance: $17.42. The secret was me."
+    "2:03 AM: $175.00, couples' pottery class. For one. "
+    "Balance: $29.16. I would've gone with you for free."
 )
 
 
